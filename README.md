@@ -1,2 +1,45 @@
-# southside-media
-Southside Media one-page website (source)
+# Southside Media — one-page website
+
+Static one-page marketing site for **Southside Media**, a local website-building business based in Pamplin, VA (Appomattox County), serving Southside Virginia.
+
+- Canonical domain (planned): https://southsidemediava.com/
+- Hosting (planned): Cloudflare Pages project `southside-media`
+- This GitHub repo is the source. GitHub Pages is **not** enabled, and there is no CNAME file.
+
+## Files
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | The one-page site (hero, services, about, process, pricing, testimonials, FAQ, contact) |
+| `404.html` | On-brand "page not found" page |
+| `css/styles.css` | Styles (mobile-first). Linked as `css/styles.css?v=1` |
+| `js/main.js` | Mobile menu + quote-form mailto fallback. Linked as `js/main.js?v=1` |
+| `assets/logo.svg`, `assets/logo-light.svg` | Horizontal logo lockup (dogwood + play-button mark, "Southside Media" wordmark) |
+| `assets/logo-mark.svg`, `assets/logo-mark-light.svg` | Dogwood mark only |
+| `assets/favicon.svg`, `assets/apple-touch-icon.png` | Icons |
+| `assets/og-image.png` | 1200x630 social share image |
+| `assets/fonts/` | Self-hosted Fraunces (headings) and Inter (body), subset to Latin |
+| `robots.txt`, `sitemap.xml` | SEO |
+| `_headers` | Cloudflare Pages security headers and caching |
+| `_redirects` | Prepared www → apex redirect (takes effect once the custom domain is attached) |
+
+Brand palette: deep forest green `#1F3D2B` / `#2F5A3F`, warm cream `#F5EFE3` / `#FBF8F1`, brick-burgundy `#8C2F2B`, charcoal text `#1C1A17`. No blue, no orange.
+
+**After any visual change, bump the cache-busting version** on `css/styles.css?v=1` and `js/main.js?v=1` (in `index.html` and `404.html`) so visitors don't see stale files.
+
+## Placeholders the owner still needs to fill in
+
+Search the project for `TODO owner` to find each one.
+
+1. **Phone number** — `[PHONE]` shown in the header, contact section, footer, and 404 page; links use `tel:+10000000000`. Replace both the visible text and the `tel:` value (e.g. `tel:+14345551234`).
+2. **Email address** — `[EMAIL]` shown in the contact section and footer; links use `mailto:hello@example.com`. Also replace `hello@example.com` in `js/main.js` (the mailto fallback).
+3. **Formspree form ID** — the quote form posts to `https://formspree.io/f/FORM_ID_PLACEHOLDER`. Create a form at formspree.io and replace `FORM_ID_PLACEHOLDER` with its ID. Until then, submitting the form opens the visitor's email app with the details filled in (sent to `hello@example.com`). Also set the Formspree notification email there.
+4. **Testimonials** — three placeholder cards (`[Client testimonial goes here]` / `[Client name, Business, Town]`). Replace them with real quotes only, with each client's permission, or hide the section by adding `hidden` to `<section id="testimonials">`. See the HTML comment above that section.
+5. **Custom domain** — `southsidemediava.com` is not yet in the Cloudflare account (and did not resolve publicly when this was built). Once the domain is registered and added to Cloudflare with active nameservers, attach `southsidemediava.com` and `www.southsidemediava.com` to the Pages project. The canonical, Open Graph, sitemap, and robots URLs already use `https://southsidemediava.com/`.
+
+## Local preview
+
+```bash
+python3 -m http.server 8080
+# then open http://localhost:8080/
+```
