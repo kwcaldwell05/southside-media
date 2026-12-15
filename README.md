@@ -3,8 +3,10 @@
 Static one-page marketing site for **Southside Media**, a local website-building business based in Pamplin, VA (Appomattox County), serving Southside Virginia.
 
 - Canonical domain (planned): https://southsidemediava.com/
-- Hosting (planned): Cloudflare Pages project `southside-media`
+- Hosting: Cloudflare Pages project `southside-media`, live at https://southside-media.pages.dev
+- The custom domain `southsidemediava.com` is **not attached yet**: it was not in the Cloudflare account and did not resolve publicly (appears unregistered) when the site was built.
 - This GitHub repo is the source. GitHub Pages is **not** enabled, and there is no CNAME file.
+- Binary assets (PNG images and WOFF2 fonts) are stored in this repo as base64 copies in `binary-assets/`. Run `bash scripts/restore-binary-assets.sh` to recreate `assets/og-image.png`, `assets/apple-touch-icon.png`, and `assets/fonts/*.woff2`, then check them against `binary-assets/SHA256SUMS`. The deployed site on Cloudflare already has the real binary files.
 
 ## Files
 
@@ -17,7 +19,7 @@ Static one-page marketing site for **Southside Media**, a local website-building
 | `assets/logo.svg`, `assets/logo-light.svg` | Horizontal logo lockup (dogwood + play-button mark, "Southside Media" wordmark) |
 | `assets/logo-mark.svg`, `assets/logo-mark-light.svg` | Dogwood mark only |
 | `assets/favicon.svg`, `assets/apple-touch-icon.png` | Icons |
-| `assets/og-image.png` | 1200x630 social share image |
+| `assets/og-image.png` | 1200x630 social share image (see `binary-assets/`) |
 | `assets/fonts/` | Self-hosted Fraunces (headings) and Inter (body), subset to Latin |
 | `robots.txt`, `sitemap.xml` | SEO |
 | `_headers` | Cloudflare Pages security headers and caching |
