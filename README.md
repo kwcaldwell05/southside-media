@@ -14,10 +14,11 @@ Static one-page marketing site for **Southside Media**, a local website-building
 | --- | --- |
 | `index.html` | The one-page site (hero, services, about, process, pricing, testimonials, FAQ, contact) |
 | `404.html` | On-brand "page not found" page |
-| `css/styles.css` | Styles (mobile-first). Linked as `css/styles.css?v=2` |
-| `js/main.js` | Mobile menu + quote-form mailto fallback. Linked as `js/main.js?v=1` |
-| `assets/logo.svg`, `assets/logo-light.svg` | Horizontal logo lockup (dogwood + play-button mark, "Southside Media" wordmark) |
-| `assets/logo-mark.svg`, `assets/logo-mark-light.svg` | Dogwood mark only |
+| `css/styles.css` | Styles (mobile-first). Linked as `css/styles.css?v=3` |
+| `js/main.js` | Mobile menu + quote-form mailto fallback. Linked as `js/main.js?v=2` |
+| `assets/logo.svg`, `assets/logo-light.svg` | Horizontal logo lockup: navy/slate hexagon S mark + "Southside Media" wordmark (`logo-light.svg` is for dark backgrounds) |
+| `assets/logo-stacked.svg`, `assets/logo-stacked-light.svg` | Stacked logo lockup (hexagon S mark above the wordmark), matching the owner's logo image; light version for dark backgrounds |
+| `assets/mark.svg`, `assets/mark-light.svg` | Hexagon S mark only (light version for dark backgrounds) |
 | `assets/favicon.svg`, `assets/apple-touch-icon.png` | Icons |
 | `assets/og-image.png` | 1200x630 social share image (see `binary-assets/`) |
 | `assets/fonts/` | Self-hosted Fraunces (headings) and Inter (body), subset to Latin |
@@ -25,9 +26,9 @@ Static one-page marketing site for **Southside Media**, a local website-building
 | `_headers` | Cloudflare Pages security headers and caching |
 | `_redirects` | Prepared www → apex redirect (takes effect once the custom domain is attached) |
 
-Brand palette: deep forest green `#1F3D2B` / `#2F5A3F`, warm cream `#F5EFE3` / `#FBF8F1`, brick-burgundy `#8C2F2B`, charcoal text `#1C1A17`. No blue, no orange.
+Brand palette: navy `#1C2C4D` / deep navy `#10182C`, slate `#5A6577` / `#4A5568`, light slate borders `#CBD5E1`, on the warm cream backgrounds `#FBF8F1` / `#F5EFE3`. The logo is the owner's navy/slate hexagon S lockup.
 
-**After any visual change, bump the cache-busting version** on `css/styles.css?v=2` and `js/main.js?v=1` (in `index.html` and `404.html`) so visitors don't see stale files.
+**After any visual change, bump the cache-busting version** on `css/styles.css?v=3` and `js/main.js?v=2` (in `index.html` and `404.html`) so visitors don't see stale files.
 
 ## Placeholders the owner still needs to fill in
 
